@@ -30,7 +30,7 @@ Custom Actions & Layout Components
 
  - Preview 
 
-🌐 Live Demo link: https://content-forge-1e0e598d.base44.app/Generator 
+🌐 Live Demo link: https://aetheria-studio-71960221.base44.app/
 
  - How It Works 
 
