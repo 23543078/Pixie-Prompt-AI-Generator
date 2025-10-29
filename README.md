@@ -30,7 +30,7 @@ Custom Actions & Layout Components
 
  - Preview 
 
-🌐 Live Demo link: https://aetheria-studio-71960221.base44.app/
+🌐 Live Demo link: https://pixie-prompt-ai-generator-08219092.base44.app/
 
  - How It Works 
 
